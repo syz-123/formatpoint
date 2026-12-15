@@ -2,7 +2,7 @@
 
 Turn notes into editable slides using a PowerPoint you already have. You can also match images to a slide layout or apply a client logo and color palette.
 
-**[Download the Apple silicon Mac preview](https://github.com/syz-123/formatpoint/releases/tag/v0.1.0-preview)**. Under **Assets**, choose **FormatPoint-Public-Preview-Mac-Apple-silicon.zip**. The same page has the SHA-256 checksum and testing guide. The app includes its runtime. Drafting and exporting work without Codex, a separate Python installation, or an API key.
+**[Download the Apple silicon Mac preview](https://github.com/syz-123/formatpoint/releases/tag/v0.1.0-preview.2)**. Under **Assets**, choose **FormatPoint-Public-Preview-Mac-Apple-silicon.zip**. The same page has the SHA-256 checksum and testing guide. The app includes its runtime. Drafting and exporting work without Codex, a separate Python installation, or an API key.
 
 ## Install on your Mac
 
