@@ -13,7 +13,7 @@ Turn notes into editable slides using a PowerPoint you already have. You can als
 ## Try one editable export
 
 1. Open **Format slides from notes** and choose a simple PowerPoint with a title and body text as your reference. Select the slide to match.
-2. Paste two lines, **Weekly update** and **The pilot is ready for feedback.** Click **Review slide split**. In the review, put those lines into the title and body fields if they are blank. If the notes are flagged as unassigned, confirm that you’ve reviewed them, then download the editable PowerPoint.
+2. Paste two lines, **Weekly update** and **The pilot is ready for feedback.** Click **Propose slide split**. In the review, put those lines into the title and body fields if they are blank. If the notes are flagged as unassigned, confirm that you’ve reviewed them, then download the editable PowerPoint.
 3. Open the download in PowerPoint, click the title, and change a word. That confirms the text is editable.
 
 DeepSeek is optional and off by default. Share feedback in [GitHub Issues](https://github.com/syz-123/formatpoint/issues) with your macOS version and the step where you got stuck. Use fictional content in examples.
